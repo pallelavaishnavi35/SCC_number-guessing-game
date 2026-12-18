@@ -1,0 +1,275 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+body.dark {
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.game-container {
+    width: 100%;
+    max-width: 520px;
+}
+
+.game-card {
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.dark .game-card {
+    background: #202b3c;
+    color: white;
+}
+
+.game-icon {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 27px;
+    color: #6545c5;
+    margin-bottom: 8px;
+}
+
+.dark h1 {
+    color: #b9a5ff;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 22px;
+}
+
+.dark .subtitle {
+    color: #ccc;
+}
+
+.instructions {
+    background: #f1edff;
+    padding: 15px;
+    border-radius: 12px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+.dark .instructions {
+    background: #303d53;
+}
+
+.difficulty {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.difficulty label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+select, input {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+}
+
+select:focus, input:focus {
+    border-color: #7654d6;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.stat-box {
+    background: #f1edff;
+    padding: 14px 5px;
+    border-radius: 12px;
+}
+
+.dark .stat-box {
+    background: #303d53;
+}
+
+.stat-box span {
+    font-size: 12px;
+    color: #666;
+}
+
+.dark .stat-box span {
+    color: #ddd;
+}
+
+.stat-box h2 {
+    color: #704bd2;
+    margin-top: 7px;
+    font-size: 25px;
+}
+
+.progress-container {
+    height: 12px;
+    background: #e5e5e5;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+#progressBar {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, #31d6a0, #5b65e8);
+    transition: width 0.4s;
+}
+
+#rangeText {
+    margin: 18px 0;
+    font-size: 14px;
+    color: #777;
+}
+
+.dark #rangeText {
+    color: #ddd;
+}
+
+.input-area {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+button {
+    border: none;
+    padding: 13px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#submitBtn, #startBtn {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+#message {
+    min-height: 28px;
+    margin: 20px 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #6545c5;
+}
+
+.dark #message {
+    color: #c4b3ff;
+}
+
+.previous {
+    background: #f8f7fc;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.dark .previous {
+    background: #303d53;
+}
+
+.previous h3 {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+#previousGuesses {
+    color: #7654d6;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+#restartBtn {
+    background: #ff6b81;
+    color: white;
+}
+
+.theme-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    font-size: 20px;
+    background: white;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #888;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    .game-card {
+        padding: 22px 17px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .stat-box span {
+        font-size: 10px;
+    }
+
+    .stat-box h2 {
+        font-size: 21px;
+    }
+}

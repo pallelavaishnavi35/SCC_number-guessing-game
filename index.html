@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="themeBtn" class="theme-btn">🌙</button>
+
+    <main class="game-container">
+        <div class="game-card">
+
+            <div class="game-icon">🎯</div>
+            <h1>Number Guessing Game</h1>
+            <p class="subtitle">Can you guess the secret number?</p>
+
+            <div class="instructions">
+                <p>🎮 Guess the secret number!</p>
+                <p>💡 You will receive hints after every guess.</p>
+            </div>
+
+            <div class="difficulty">
+                <label for="level">Select Difficulty</label>
+                <select id="level">
+                    <option value="easy">Easy (1 - 50)</option>
+                    <option value="medium" selected>Medium (1 - 100)</option>
+                    <option value="hard">Hard (1 - 500)</option>
+                </select>
+            </div>
+
+            <div class="stats">
+                <div class="stat-box">
+                    <span>Attempts Left</span>
+                    <h2 id="attempts">7</h2>
+                </div>
+
+                <div class="stat-box">
+                    <span>Current Score</span>
+                    <h2 id="score">0</h2>
+                </div>
+
+                <div class="stat-box">
+                    <span>Best Score</span>
+                    <h2 id="bestScore">0</h2>
+                </div>
+            </div>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="rangeText">Enter a number between 1 and 100</p>
+
+            <div class="input-area">
+                <input
+                    type="number"
+                    id="guessInput"
+                    placeholder="Enter your guess"
+                    disabled
+                >
+
+                <button id="submitBtn" disabled>
+                    Submit Guess
+                </button>
+            </div>
+
+            <p id="message">Click Start Game to begin!</p>
+
+            <div class="previous">
+                <h3>Previous Guesses</h3>
+                <div id="previousGuesses">No guesses yet</div>
+            </div>
+
+            <div class="buttons">
+                <button id="startBtn">Start Game</button>
+                <button id="restartBtn">Restart Game</button>
+            </div>
+
+            <div class="footer">
+                <p>✨ Think Smart • Guess Right • Win Big ✨</p>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
